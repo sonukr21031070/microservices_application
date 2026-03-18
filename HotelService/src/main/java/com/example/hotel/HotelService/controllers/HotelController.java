@@ -23,7 +23,7 @@ public class HotelController {
 
     // get single
     @GetMapping("/{hotelId}")
-    public ResponseEntity<Hotel> getHotel(@RequestBody String hotelId) {
+    public ResponseEntity<Hotel> getHotel(@PathVariable String hotelId) {
         return ResponseEntity.status(HttpStatus.OK).body(hotelService.get(hotelId));
     }
 

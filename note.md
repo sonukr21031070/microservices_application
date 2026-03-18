@@ -10,3 +10,5 @@ till now what we have done :
 
 2.) Created service-registry(discovery-server) which contains eureka where all three services we registered and was accessing each service through ip-address.
 
+3.) How services registered on discovery server will communicate
+
