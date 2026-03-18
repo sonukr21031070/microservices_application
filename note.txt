@@ -1,0 +1,4 @@
+Microservices
+till now what we have done :
+1.) Created user-service, hotel-service, rating-service
+2.) Created service-registry which contains eureka where all three services we registered and was accessing each service through ip-address.
